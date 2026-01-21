@@ -1,0 +1,18 @@
+Buffer vs Uint8Array
+Buffer (Node.js specific):
+
+A Node.js-specific class for handling binary data
+Built on top of Uint8Array but with additional methods
+Only works in Node.js environment
+
+Uint8Array (Standard JavaScript):
+
+Part of the standard JavaScript TypedArray family
+Works in both browsers and Node.js
+Universal across all JavaScript environments
+
+Why pdf-parse version 2.4.5 requires Uint8Array
+
+Cross-platform compatibility: The newer version of pdf-parse is designed to work in both Node.js AND browsers. Since browsers don't have Buffer, they use Uint8Array as the standard.
+Modern JavaScript standards: Uint8Array is part of the ECMAScript standard, making it more future-proof and portable.
+Consistency: By requiring Uint8Array, the library ensures consistent behavior across all platforms.
